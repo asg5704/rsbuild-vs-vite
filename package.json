@@ -1,0 +1,17 @@
+{
+  "name": "rsbuild-vs-vite-benchmarks",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Benchmark harness for Rsbuild vs Vite",
+  "scripts": {
+    "bench:cold:rsbuild": "node scripts/benchmark.mjs cold app-rsbuild",
+    "bench:cold:vite": "node scripts/benchmark.mjs cold app-vite",
+    "bench:cold:both": "npm run bench:cold:rsbuild && npm run bench:cold:vite",
+    "bench:incremental:rsbuild": "node scripts/benchmark.mjs incremental app-rsbuild",
+    "bench:incremental:vite": "node scripts/benchmark.mjs incremental app-vite",
+    "bench:incremental:both": "npm run bench:incremental:rsbuild && npm run bench:incremental:vite",
+    "bench:size:rsbuild": "node scripts/benchmark.mjs size app-rsbuild",
+    "bench:size:vite": "node scripts/benchmark.mjs size app-vite",
+    "bench:size:both": "npm run bench:size:rsbuild && npm run bench:size:vite"
+  }
+}

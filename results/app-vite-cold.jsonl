@@ -1,0 +1,5 @@
+{"timestamp":"2026-02-27T23:31:10.289Z","task":"cold","app":"app-vite","appDir":"/Users/agarcia/oss/benchmarks/rsbuild-vs-vite/app-vite","machine":"Apple M1 Pro (user-reported)","tool":"vite","coldBuildMs":2233.22}
+{"timestamp":"2026-02-27T23:31:23.919Z","task":"cold","app":"app-vite","appDir":"/Users/agarcia/oss/benchmarks/rsbuild-vs-vite/app-vite","machine":"Apple M1 Pro (user-reported)","tool":"vite","coldBuildMs":2075.28}
+{"timestamp":"2026-02-27T23:31:30.301Z","task":"cold","app":"app-vite","appDir":"/Users/agarcia/oss/benchmarks/rsbuild-vs-vite/app-vite","machine":"Apple M1 Pro (user-reported)","tool":"vite","coldBuildMs":2071.94}
+{"timestamp":"2026-02-27T23:31:46.702Z","task":"cold","app":"app-vite","appDir":"/Users/agarcia/oss/benchmarks/rsbuild-vs-vite/app-vite","machine":"Apple M1 Pro (user-reported)","tool":"vite","coldBuildMs":2036.29}
+{"timestamp":"2026-02-27T23:31:58.454Z","task":"cold","app":"app-vite","appDir":"/Users/agarcia/oss/benchmarks/rsbuild-vs-vite/app-vite","machine":"Apple M1 Pro (user-reported)","tool":"vite","coldBuildMs":2085.48}
